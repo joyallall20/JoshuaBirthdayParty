@@ -31,7 +31,7 @@ const Hero = () => {
       />
 
       {/* Main Heading */}
-      <div className="absolute top-87 left-14 text-center lg:left-20 lg:top-50 z-20">
+      <div className="absolute top-87 left-9 text-center lg:left-20 lg:top-50 z-20">
         <motion.h2
       className="text-2xl md:text-4xl font-extrabold text-gradient bg-gradient-to-r from-teal-400 via-yellow-400 to-pink-500
                  bg-clip-text text-transparent drop-shadow-lg tracking-wide uppercase select-none"
@@ -114,7 +114,7 @@ const Hero = () => {
         className='hidden lg:block absolute lg:w-100 w-60 top-85 left-65 lg:left-240 lg:top-75'
       />
 
-      <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-30">
+      <div className="absolute bottom-15 left-1/2 transform -translate-x-1/2 z-30">
         <NavButtons sections={sections} />
       </div>
     </div>
